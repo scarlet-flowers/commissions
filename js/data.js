@@ -1791,6 +1791,17 @@ var data = {
 			date_str: "July 2017",
 			tags: ["Fire Emblem", "Chrom", "Female Robin", "Chrobin", "Request"],
 			hidden: false
+		},		
+		{
+			src: ["https://cdn.imgchest.com/files/f57fa5b186af.png"],
+			thumbnail: "https://cdn.imgchest.com/files/1882579d266f.png",
+			title: "Hana Obore",
+			artist: "AllesiaTheHedge",
+			artist_url: "https://x.com/AllesiaTheHedge",
+			desc: "The song Hana Obore reminds me so much of Flowery and Ralsei, so I wanted to get a piece referencing that. Allesia did a great job with the angle, it's so fun and dynamic! I also love the Bannerys, haha.",
+			date_str: "October 2026",
+			tags: ["Deltarune", "Flowery", "Ralsei", "Flowsei", "Vocaloid"],
+			hidden: false
 		},			
 		{
 			src: ["https://cdn.imgchest.com/files/894c0f241bbd.PNG"],
