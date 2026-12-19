@@ -21,7 +21,29 @@ var data = {
 			date_str: "",
 			tags: [""],
 			hidden: true
-		},		
+		},					
+		{
+			src: ["https://cdn.imgchest.com/files/69eaac927c3d.png"],
+			thumbnail: "https://cdn.imgchest.com/files/8c54de741705.png",
+			title: "Hot Springs Honeymoon",
+			artist: "PomeloMelon",
+			artist_url: "https://x.com/PomeloMelon1",
+			desc: "This is probably the most NSFW piece I've ever gotten, lol. But that's the nature of a hot springs setting. Also, as a bonus, the mark of Grima is visible on Lucina's shoulder to show off who her mother is. Always enjoy including that in whenever i can.",
+			date_str: "December 2026",
+			tags: ["Fire Emblem", "Lucina", "Inigo", "Anna", "Lucinigo"],
+			hidden: false
+		},						
+		{
+			src: ["https://cdn.imgchest.com/files/b0b09444ca00.png"],
+			thumbnail: "https://cdn.imgchest.com/files/473bc360c55e.png",
+			title: "First Meetings",
+			artist: "KaoruDrawsHere",
+			artist_url: "https://x.com/kaorudrawshere",
+			desc: "The first meeting between the princess of Ylisse and the duke-to-be of Rosanne. Although he's still feeling a little shy, there's something about this girl that reminds Inigo of the pretty lady that's always hanging around his 'big brother.' So, maybe he won't be too scared to part from his mother to go say hi.",
+			date_str: "October 2026",
+			tags: ["Fire Emblem", "Lucina", "Inigo", "Olivia", "Robin", "Lucinigo", "Chrobin", "Viriolivia"],
+			hidden: false
+		},				
 		{
 			src: ["https://cdn.imgchest.com/files/cf5face30a02.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/1e98d2a64ad7.png",
